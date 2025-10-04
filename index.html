@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><img src="CompanyLogo.png" alt="Company Logo" height="50" width="200"></div>
+    <nav class="nav-links" id="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Services</a>
+      <a href="#">Blog</a>
+      <a href="#">FAQ</a>
+      <button class="contact-btn">Contact Us</button>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your Resume <span>Deserves A Yes</span> Let’s Make It Happen</h1>
+      <p>Stand out from the competition with a professionally crafted resume designed to impress recruiters.</p>
+      <div class="hero-buttons">
+        <button class="primary-btn">Buy My Product</button>
+        <button class="secondary-btn">Contact Me</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://via.placeholder.com/400x400" alt="Hero Image">
+      <div class="rating-badge">
+        <p>⭐ 4.9</p>
+        <small>Customer Rating</small>
+      </div>
+      <div class="client-box">
+        <p>200+ Happy Clients</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>You’re Not Just <span>Another Applicant</span> And Your Resume Shouldn’t Look Like One</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <img src="https://via.placeholder.com/100" alt="">
+        <h3>A Resume That Gets You Noticed</h3>
+        <p>Custom-tailored designs that make your achievements stand out.</p>
+      </div>
+      <div class="feature-card">
+        <img src="https://via.placeholder.com/100" alt="">
+        <h3>A Design That Talks For You</h3>
+        <p>Showcase your skills and story with visual appeal.</p>
+      </div>
+      <div class="feature-card">
+        <img src="https://via.placeholder.com/100" alt="">
+        <h3>Build a Strong First Impression</h3>
+        <p>Grab attention with a resume that looks as good as it reads.</p>
+      </div>
+      <div class="feature-card">
+        <img src="https://via.placeholder.com/100" alt="">
+        <h3>AI-Based Optimization</h3>
+        <p>Crafted with data-driven insights to maximize your hiring potential.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Company Name. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => nav.classList.toggle('show'));
+  </script>
+</body>
+</html>
